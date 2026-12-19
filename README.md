@@ -1,6 +1,6 @@
 # HANDAventures, installable version
 
-**HANDAventures: Interactive Story Game Adventure**
+**HANDAventures: Handling Adversities through Interactive Story Game Adventure**
 
 This repository is the same Handaventures game as the claude.ai page, version 5 of December 19, 2026, made installable. On a phone it gets its own icon on the home screen, opens without the browser bar, and plays without internet after the first visit.
 

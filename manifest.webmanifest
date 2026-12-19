@@ -1,0 +1,74 @@
+{
+  "id": "/handaventures/",
+  "name": "HANDAventures",
+  "short_name": "Handaventures",
+  "description": "HANDAventures: Handling Adversities through Age-appropriate Game-based Adventures. Five choose-your-path stories about what to do before, during and after a typhoon, a flood, an earthquake, a fire and a school lockdown. Made for children about 7 to 12 years old. Plays without internet once it is installed.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b2a4a",
+  "theme_color": "#1b2a4a",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "games",
+    "kids"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/phone-title.jpg",
+      "sizes": "824x1784",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "The title screen: the family in front of their house, and the five stories to choose from"
+    },
+    {
+      "src": "screenshots/phone-choice.jpg",
+      "sizes": "824x1784",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "A choice in Bagyong Kulog: stay inside and listen to the radio, or run outside to see what happened"
+    },
+    {
+      "src": "screenshots/phone-tip.jpg",
+      "sizes": "824x1784",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "After a choice: what happened, a safety tip and a safety star"
+    },
+    {
+      "src": "screenshots/wide-title.jpg",
+      "sizes": "1688x780",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "The title screen on a phone held sideways"
+    }
+  ]
+}

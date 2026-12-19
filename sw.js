@@ -1,8 +1,8 @@
-/* Handaventures offline copy, version efc7efd7accd.
+/* Handaventures offline copy, version b66d6330fefe.
    Made by tools/pwa.mjs from the game page: change that script, not this file.
    It keeps the game's own files on the device so the game opens without internet.
    It keeps nothing about the player. */
-const CACHE = 'handaventures-efc7efd7accd';
+const CACHE = 'handaventures-b66d6330fefe';
 const FILES = ["./","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-192.png","./icons/maskable-512.png","./icons/apple-touch-icon.png","./icons/favicon-32.png"];
 
 self.addEventListener('install', (event) => {

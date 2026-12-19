@@ -2,7 +2,7 @@
   "id": "/handaventures/",
   "name": "HANDAventures",
   "short_name": "Handaventures",
-  "description": "HANDAventures: Handling Adversities through Age-appropriate Game-based Adventures. Five choose-your-path stories about what to do before, during and after a typhoon, a flood, an earthquake, a fire and a school lockdown. Made for children about 7 to 12 years old. Plays without internet once it is installed.",
+  "description": "HANDAventures: Interactive Story Game Adventure. Five choose-your-path stories about what to do before, during and after a typhoon, a flood, an earthquake, a fire and a school lockdown. Made for children about 7 to 12 years old. Plays without internet once it is installed.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

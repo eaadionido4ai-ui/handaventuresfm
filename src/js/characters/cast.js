@@ -529,7 +529,6 @@ const CAST = {
         e,
         HAIR_BLACK,
         (n, i) => {
-          const o = Math.abs(n);
           let s = lerp(1.045, 0.86, hairBand(n, i, 0.62, 1.14));
           s = lerp(s, 0.95, smooth(0.3, 0.5, i));
           return lerp(s, 0.93, smooth(-0.08, -0.26, i));
@@ -1317,7 +1316,6 @@ export function starGeometry(e, t, n = 0.46) {
   }
   return new ExtrudeGeometry(i, { depth: t, bevelEnabled: false });
 }
-const CAST_NAMES = Object.keys(CAST);
 const GEAR_COLORS = {
   ate: ['#ffc400', '#e23d28'],
   kuyaYou: ['#ffc400', '#2b59c3'],

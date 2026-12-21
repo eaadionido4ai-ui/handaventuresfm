@@ -403,7 +403,7 @@ async function playRun(run, watch = null) {
         stage.update(0.033);
       }
       ui.stars(run.stars);
-      ui.status(scene.status, scene.time, scene.title);
+      ui.status(scene.status, scene.time);
       stage.cam.safe(...ui.safe());
       stage.cam.snap();
       ui.chapter(scene.title, watch ? 'Watching again' : scene.time);
@@ -694,7 +694,7 @@ async function playEnding(show, run, story, film) {
   sound.bed();
   ui.hush();
   ui.stars(run.stars);
-  ui.status(story.endStatus, story.endChip, '');
+  ui.status(story.endStatus, story.endChip);
   show.fast = true;
   film.ending(show, run, endingId);
   show.fast = false;
@@ -900,7 +900,7 @@ async function returnToEnding(chapters) {
     sound.bed();
     ui.hush();
     ui.stars(run.stars);
-    ui.status(story.endStatus, story.endChip, '');
+    ui.status(story.endStatus, story.endChip);
     show.fast = true;
     film.ending(show, run, endingId);
     show.fast = false;

@@ -245,13 +245,11 @@ export class Sound {
       l[p] = c;
     }
     let h = 0;
-    let u = 0;
     for (let p = 0; p < o; p++) {
       const f = l[h];
       a[p] = f * Math.min(1, p / 60) * Math.min(1, (o - p) / 3e3);
       const d = 0.5 * (f + l[(h + 1) % r]);
       l[h] = d * 0.9962;
-      u = f;
       h = (h + 1) % r;
     }
     return (this.strings[n] = s);

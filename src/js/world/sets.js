@@ -123,7 +123,6 @@ export function palm(e, t, n = {}) {
     const y = vec3(cos(m), 0, sin(m));
     const x = vec3(-sin(m), 0, cos(m));
     const b = p[d % 4];
-    const w = (_) => vec3(r.x + y.x * u * _, r.y + 0.05 + g * _ - (g + 0.62 + 0.2 * i()) * _ * _, r.z + y.z * u * _);
     const T = [];
     const S = 0.62 + 0.2 * i();
     const E = (_) =>

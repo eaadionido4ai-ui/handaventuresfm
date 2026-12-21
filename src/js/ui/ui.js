@@ -120,7 +120,7 @@ export class UI {
     style.setProperty('--acc', entry.c);
     style.setProperty('--acc2', entry.c2);
   }
-  status(status, time, title) {
+  status(status, time) {
     let html = '';
     if (status?.k === 'signal') {
       const signal = status.n;

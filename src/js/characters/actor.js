@@ -241,7 +241,7 @@ const GESTURES = {
   ],
   pick: [
     1.4,
-    (e, t, n, i, o, s) => {
+    (e, t, n, i, o) => {
       const a = e.H;
       o.y -= a.ph * 0.4 * i;
       o.z -= 0.06 * i;
@@ -253,7 +253,6 @@ const GESTURES = {
   reach: [
     1.6,
     (e, t, n, i, o, s) => {
-      const a = e.H;
       if (s.at) {
         moveHandLocal(e, o, 'R', s.at, i);
         if (s.both) {
@@ -267,7 +266,6 @@ const GESTURES = {
   hug: [
     2.4,
     (e, t, n, i, o, s) => {
-      const a = e.H;
       const r = s.with;
       if (r) {
         tmpDir.copy(r.root.position);
@@ -300,7 +298,6 @@ const GESTURES = {
   mano: [
     2.3,
     (e, t, n, i, o, s) => {
-      const a = e.H;
       o.torso.x += 0.36 * i;
       o.head.x += 0.26 * i;
       o.y -= 0.02 * i;
@@ -580,7 +577,7 @@ export class Actor {
     this.lean = 0;
     this.tired = 0;
     this.shadowK = 1;
-    const s = (this.P = {
+    this.P = {
       R: vec3(),
       L: vec3(),
       torso: vec3(),
@@ -594,7 +591,7 @@ export class Actor {
       spin: 0,
       sq: 0,
       tip: 0,
-    });
+    };
     this.fu = faceUniforms(t.face);
     this.face = new Face(this.fu, t.face);
     const a = (this.skin = toonMaterial({ color: t.skin, rim: 0.9 }));
@@ -1029,8 +1026,8 @@ export class Actor {
     ]) {
       const O = (((this.phase + I) % 2) + 2) % 2;
       let q;
-      let H = 0;
-      let j = 0;
+      let H;
+      let j;
       if (O < 1) {
         q = S * (0.5 - O);
         j = smooth(0.72, 1, O) * 0.55 * r;

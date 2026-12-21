@@ -1,6 +1,5 @@
 import {
   BoxGeometry,
-  CylinderGeometry,
   DoubleSide,
   Group,
   Mesh,
@@ -101,9 +100,6 @@ export function field(e) {
     m.rotateX(f * 0.42);
     m.translate(a, 2 * l + 0.74, c - 0.25 + f * 1.33);
     i.add(m, '#c9503f', { lo: 0.9, j: 0.02 });
-  }
-  {
-    const f = new CylinderGeometry(0.01, 2.6, 1.15, 3, 1).rotateX(PI / 2);
   }
   for (const [f, d] of [
     [-8.2, '#e8577e'],

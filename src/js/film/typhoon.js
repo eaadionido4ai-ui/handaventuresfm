@@ -679,7 +679,7 @@ export const typhoonFilm = {
     },
     evening: {
       near: 'migo',
-      set(director, t) {
+      set(director) {
         director.s.place('sala');
         director.sky('night', 0, 'lit');
         director.music('storm');
@@ -773,7 +773,7 @@ export const typhoonFilm = {
         flash: {
           like: /flash ?light|torch|go bag|\bbag\b|ilaw/,
           bond: { migo: 1 },
-          async go(director, t) {
+          async go(director) {
             director.s.thing('bag').userData.openT = 1;
             director.look('you', director.s.thing('bag').position);
             await director.act('you', 'pick', { dur: 0.9 });
@@ -1442,7 +1442,6 @@ export const typhoonFilm = {
             },
             async (director, t) => {
               director.s.drop('stick');
-              const n = director.s.thing('stick');
               director.toss('stick', [1.05, 0.02, 1.25], 0.35, { arc: 0.02 });
               director.sfx('tap');
               director.to('you', 0.35, 0.3, { v: 1.3, face: 0.4 });

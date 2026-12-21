@@ -99,7 +99,7 @@ export class SmokePlume {
   }
 }
 export class Flames {
-  constructor(t, n = {}) {
+  constructor(t) {
     const i = [];
     const o = [];
     const s = [];
@@ -225,7 +225,6 @@ export class WaterJet {
     this.o.visible = true;
     const s = n.x - t.x;
     const a = n.z - t.z;
-    const r = Math.hypot(s, a) || 1;
     for (let l = 0; l < this.n; l++) {
       const c = l / (this.n - 1);
       const h = t.x + s * c;

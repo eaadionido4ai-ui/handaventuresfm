@@ -404,7 +404,7 @@ export function classroom(e) {
     [0.54, -1.1],
     [1.62, -1.1],
   ];
-  n.desks = n.D.map(([d, m], g) => {
+  n.desks = n.D.map(([d, m]) => {
     const y = put(h(), d, 0, m);
     n.g.add(y);
     return y;

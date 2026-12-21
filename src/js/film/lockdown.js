@@ -207,7 +207,6 @@ export const lockdownFilm = {
               await t({ shot: null, act: 'shh' });
             },
             async (director, t) => {
-              const n = director.s.W;
               const i = t({ shot: director.free([0.9, 1.35, 4.8], [0.7, 1.15, -0.8], 40) });
               director.off('you');
               director.A('teacher').pos.set(director.X - 1.9, 0, -1.7);

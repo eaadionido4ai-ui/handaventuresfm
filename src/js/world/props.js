@@ -432,7 +432,6 @@ export const PROPS = {
     t.lineTo(-0.27, 0.06);
     t.closePath();
     const n = new ShapeGeometry(t);
-    const i = n.attributes.position;
     e.add(propMesh(n, toonMaterial({ color: '#e4473a', side: DoubleSide, rim: 1 })));
     const o = (r, l) => {
       const c = new Shape();

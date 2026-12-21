@@ -39,7 +39,6 @@ const widenPattern = (pattern) =>
 const likePattern = (like) => like && new RegExp(like.source.split('|').map(widenPattern).join('|'), 'gi');
 export function matchTypedMove(typed, choices, ways, shot = {}) {
   const text = normalize(String(typed).replace(/[,;.!]+/g, ' zz '));
-  const words = new Set(keywords(text));
   const patterns = ways.map((way) => likePattern(way.like));
   const countMatches = (index, part) => new Set(part.match(patterns[index] ?? /(?!)/g) ?? []).size;
   if (findAside(typed, shot)) {

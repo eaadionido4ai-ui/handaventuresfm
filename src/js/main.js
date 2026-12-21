@@ -21,6 +21,7 @@ import { findAside, matchTypedItems, matchTypedMove, replyToTypedMove } from './
 import { STORIES } from './stories.js';
 import { REVIEWS, VERSION } from './about.js';
 import { Tour } from './ui/tour.js';
+import { eraseSave, save, writeSave } from './save.js';
 const TEST_MODE = false;
 const ui = new UI();
 const sound = new Sound();
@@ -38,19 +39,6 @@ addEventListener('unhandledrejection', (e) => {
     e.preventDefault();
   }
 });
-const SAVE_KEY = 'handaventures:v1';
-const save = { name: '', hero: 'ate', age: '', ends: {}, runs: {}, last: {}, set: {}, at: 0 };
-try {
-  Object.assign(save, JSON.parse(localStorage.getItem(SAVE_KEY)) ?? {});
-} catch {}
-if (!save.last || typeof save.last !== 'object') {
-  save.last = {};
-}
-const writeSave = () => {
-  try {
-    localStorage.setItem(SAVE_KEY, JSON.stringify(save));
-  } catch {}
-};
 const savedRun = (storyId) => {
   const saved = save.runs[storyId];
   const entry = STORIES.find((item) => item.id === storyId);
@@ -1158,9 +1146,7 @@ function onSheetAction(action, button) {
   }
   if (action === 'wipe') {
     if (button.dataset.sure) {
-      try {
-        localStorage.removeItem(SAVE_KEY);
-      } catch {}
+      eraseSave();
       Object.assign(save, { name: '', hero: 'ate', age: '', ends: {}, runs: {}, last: {}, at: 0 });
       delete save.help;
       delete save.toured;

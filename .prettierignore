@@ -1,0 +1,4 @@
+src/index.template.html
+src/sw.template.js
+index.html
+sw.js

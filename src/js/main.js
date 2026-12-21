@@ -43,7 +43,7 @@ const save = { name: '', hero: 'ate', age: '', ends: {}, runs: {}, last: {}, set
 try {
   Object.assign(save, JSON.parse(localStorage.getItem(SAVE_KEY)) ?? {});
 } catch {}
-if (!save.last || typeof save.last != 'object') {
+if (!save.last || typeof save.last !== 'object') {
   save.last = {};
 }
 const writeSave = () => {
@@ -631,7 +631,7 @@ async function playRun(run, watch = null) {
   }
 }
 async function answerTypedMove(show, shot, run, typed, hint) {
-  const listener = typeof shot.near == 'function' ? shot.near(run) : shot.near;
+  const listener = typeof shot.near === 'function' ? shot.near(run) : shot.near;
   const reply = replyToTypedMove(typed, shot.tone, listener);
   const whisper = shot.tone === 'quiet';
   if (hint) {

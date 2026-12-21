@@ -48,7 +48,7 @@ const sin = Math.sin;
 const cos = Math.cos;
 const vec3 = (e = 0, t = 0, n = 0) => new Vector3(e, t, n);
 const propMesh = (e, t, n = {}) => {
-  const i = new Mesh(e, typeof t == 'string' ? toonMaterial({ color: t, rim: 0.9, ...n }) : t);
+  const i = new Mesh(e, typeof t === 'string' ? toonMaterial({ color: t, rim: 0.9, ...n }) : t);
   i.castShadow = true;
   i.receiveShadow = true;
   return i;

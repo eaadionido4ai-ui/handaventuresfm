@@ -39,10 +39,10 @@ export const isValidRun = (run, story) =>
     Array.isArray(run.bag) &&
     run.flags &&
     run.bond &&
-    typeof run.name == 'string'
+    typeof run.name === 'string'
   );
-export const sceneText = (scene, run) => (typeof scene.text == 'function' ? scene.text(run) : scene.text);
-export const sceneChoices = (scene, run) => (typeof scene.choices == 'function' ? scene.choices(run) : scene.choices);
+export const sceneText = (scene, run) => (typeof scene.text === 'function' ? scene.text(run) : scene.text);
+export const sceneChoices = (scene, run) => (typeof scene.choices === 'function' ? scene.choices(run) : scene.choices);
 export function shuffledChoices(scene, run) {
   const count = sceneChoices(scene, run).length;
   const order = Array.from({ length: count }, (_, i) => i);
@@ -72,7 +72,7 @@ export function applyChoice(run, choice) {
     kind: choice.kind,
     head: choice.head,
     tip: choice.tip,
-    next: typeof choice.next == 'function' ? choice.next(run) : choice.next,
+    next: typeof choice.next === 'function' ? choice.next(run) : choice.next,
   };
 }
 export function applyBag(run, scene, picks, allItems) {

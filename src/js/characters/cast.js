@@ -225,12 +225,12 @@ const bodyLathe = (e, t, n = {}) =>
     { sx: 1.05, sz: 0.88, seg: 34, ...n },
   );
 const addTorso = (e, t, n, i) => {
-  const o = shadowMesh(bodyLathe(e, TORSO_PROFILES[t], i), typeof n == 'string' ? e.cloth(n) : n);
+  const o = shadowMesh(bodyLathe(e, TORSO_PROFILES[t], i), typeof n === 'string' ? e.cloth(n) : n);
   e.spine.add(o);
   return o;
 };
 const addHips = (e, t, n, i) => {
-  const o = shadowMesh(bodyLathe(e, HIP_PROFILES[t], i), typeof n == 'string' ? e.cloth(n) : n);
+  const o = shadowMesh(bodyLathe(e, HIP_PROFILES[t], i), typeof n === 'string' ? e.cloth(n) : n);
   e.pelvis.add(o);
   return o;
 };

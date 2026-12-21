@@ -375,7 +375,7 @@ export class Sky {
     if (!n) {
       this.cur = {};
       for (const a in s) {
-        this.cur[a] = typeof s[a] == 'string' ? new Color(s[a]) : Array.isArray(s[a]) ? s[a].slice() : s[a];
+        this.cur[a] = typeof s[a] === 'string' ? new Color(s[a]) : Array.isArray(s[a]) ? s[a].slice() : s[a];
       }
       this.k = 1;
       this.apply();
@@ -431,7 +431,7 @@ export class Sky {
       for (const c in this.to) {
         const h = this.to[c];
         const u = this.from[c];
-        if (typeof h == 'string') {
+        if (typeof h === 'string') {
           this.cur[c].copy(u).lerp(l.set(h), r);
         } else if (Array.isArray(h)) {
           this.cur[c] = h.map((p, f) => lerp(u[f], p, r));

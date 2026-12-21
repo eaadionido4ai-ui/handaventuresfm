@@ -125,7 +125,7 @@ export class Director {
     return this.s.W.x;
   }
   A(t) {
-    return typeof t == 'string' ? this.s.who(t) : t;
+    return typeof t === 'string' ? this.s.who(t) : t;
   }
   V(t, n, i) {
     return vec3(this.X + t, n, i);
@@ -157,7 +157,7 @@ export class Director {
     return SHOTS.ots(this.A(t), this.A(n), i);
   }
   on3(t, n) {
-    return SHOTS.thing(typeof t == 'string' ? this.s.thing(t) : t, n);
+    return SHOTS.thing(typeof t === 'string' ? this.s.thing(t) : t, n);
   }
   free(t, n, i, o = {}) {
     const s = (a) => [this.X + a[0], a[1], a[2]];
@@ -269,7 +269,7 @@ export class Director {
   }
   face(t, n, i = 1) {
     const o = this.A(t);
-    if (typeof n == 'number') {
+    if (typeof n === 'number') {
       o.yawT = n;
     } else {
       const s = n?.isVector3 ? n : this.A(n).root.position;
@@ -284,11 +284,11 @@ export class Director {
     }
   }
   look(t, n) {
-    this.A(t).lookAt(n === 'cam' ? this.eye : n == null ? null : typeof n == 'string' ? this.A(n) : n);
+    this.A(t).lookAt(n === 'cam' ? this.eye : n == null ? null : typeof n === 'string' ? this.A(n) : n);
   }
   eyes(t, ...n) {
     for (const i of n.length ? n.map((o) => this.A(o)) : this.s.cast) {
-      const o = typeof t == 'string' ? this.A(t) : t;
+      const o = typeof t === 'string' ? this.A(t) : t;
       if (i !== o) {
         i.lookAt(o);
       }
@@ -318,7 +318,7 @@ export class Director {
       }
       return this.hold(0.6);
     }
-    if (typeof i.with == 'string') {
+    if (typeof i.with === 'string') {
       i = { ...i, with: this.A(i.with) };
     }
     if (Array.isArray(i.at)) {
@@ -414,7 +414,7 @@ export class Director {
     });
   }
   torch(t, n) {
-    this.s.light.torch = { id: t, at: (i) => i.copy(typeof n == 'function' ? n() : this.V(...n)) };
+    this.s.light.torch = { id: t, at: (i) => i.copy(typeof n === 'function' ? n() : this.V(...n)) };
     this.s.thing(t).userData.lit?.(true);
   }
   glow(t, n) {
@@ -496,7 +496,7 @@ export class Director {
   }
   async perform(t, n) {
     this.ok();
-    if (typeof n == 'function') {
+    if (typeof n === 'function') {
       let i = false;
       await n(
         this,
@@ -520,7 +520,7 @@ export class Director {
   async line(t, n) {
     this.ok();
     const i =
-      typeof t == 'string'
+      typeof t === 'string'
         ? 'narr'
         : t.sfx
           ? 'sfx'

@@ -347,7 +347,7 @@ export const placeGeometry = (e, t = 0, n = 0, i = 0, o = 0, s = 0, a = 0, r = 1
   const l = new Matrix4().compose(
     new Vector3(t, n, i),
     new Quaternion().setFromEuler(new Euler(o, s, a)),
-    typeof r == 'number' ? new Vector3(r, r, r) : new Vector3(...r),
+    typeof r === 'number' ? new Vector3(r, r, r) : new Vector3(...r),
   );
   e.applyMatrix4(l);
   return e;

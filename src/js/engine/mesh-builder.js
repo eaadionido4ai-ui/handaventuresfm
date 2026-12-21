@@ -170,7 +170,7 @@ export class MeshBuilder {
     const s = t.attributes.position;
     const a = new Float32Array(s.count);
     for (let r = 0; r < s.count; r++) {
-      a[r] = typeof i == 'function' ? i(s.getX(r), s.getY(r), s.getZ(r)) : i;
+      a[r] = typeof i === 'function' ? i(s.getX(r), s.getY(r), s.getZ(r)) : i;
     }
     t.setAttribute('aSway', new BufferAttribute(a, 1));
     (o?.leaf ? this.l : this.w).push(t);

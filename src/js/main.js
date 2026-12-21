@@ -1272,6 +1272,10 @@ function bindInput() {
     }
     swipeStartX = null;
   });
+  // The browser took the touch over, for example to scroll: forget it, so that the next tap is not read as a swipe.
+  addEventListener('pointercancel', () => {
+    swipeStartX = null;
+  });
   addEventListener('keydown', (event) => {
     if (!tour.on) {
       if (event.key === 'Escape' && !ui.locked) {

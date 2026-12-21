@@ -51,6 +51,13 @@ const SHORT_STATUS = {
   'Teachers are counting students': 'Counting students',
   'The house next door is burning': 'Next door is burning',
 };
+// While a sheet is open, the keyboard and screen readers stay inside it.
+const setBackgroundInert = (inert) => {
+  for (const id of ['top', 'dock', 'shelf']) {
+    byId(id).inert = inert;
+  }
+};
+
 export class UI {
   constructor() {
     this.set = { snd: true, pace: 'auto', big: false, tts: false };
@@ -350,12 +357,15 @@ export class UI {
       : [top, 0.185];
   }
   sheet(title, body, options = {}) {
-    this.back = document.activeElement;
+    if (!this.covered) {
+      this.back = document.activeElement;
+    }
     this.locked = !!options.locked;
     byId('sheet').innerHTML = `<header><h2>${title}</h2>${options.locked ? '' : CLOSE_BUTTON}</header>` + body;
     byId('sheet').setAttribute('aria-label', title);
     byId('oSheet').classList.add('on');
     byId('sheet').scrollTop = 0;
+    setBackgroundInert(true);
     byId('sheet').focus({ preventScroll: true });
     this.onSheet?.(true);
   }
@@ -365,6 +375,7 @@ export class UI {
     }
     byId('oSheet').classList.remove('on');
     this.locked = false;
+    setBackgroundInert(false);
     this.back?.focus?.({ preventScroll: true });
     this.onSheet?.(false);
     const after = this.after;

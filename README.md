@@ -4,7 +4,7 @@
 
 This repository is the same Handaventures game as the claude.ai page, version 5 of December 19, 2026, made installable. On a phone it gets its own icon on the home screen, opens without the browser bar, and plays without internet after the first visit.
 
-Subject for code and content validation. Concept by Celine Tatco, Senior Project Associate, UPRI. Developed with AI assistance by Edward Andrew A. Dionido, Science Research Specialist II, UPRI.
+Subject for code and content validation. Concept by Celine Tatco, Senior Project Associate, UPRI. Developed with AI assistance by Edward Andrew A. Dionido, Science Research Specialist II, UPRI. Code validated by: Yoshilyn P. Fujitani.
 
 ## Put it online
 

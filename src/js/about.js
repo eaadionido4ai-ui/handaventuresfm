@@ -1,4 +1,4 @@
-export const VERSION = { n: 5, date: 'December 19, 2026' };
+export const VERSION = { n: 5.1, date: 'December 23, 2026' };
 export const REVIEWS = [
   { name: 'Code review', what: 'How the game is built and how it runs', by: '', date: '', version: '' },
   {

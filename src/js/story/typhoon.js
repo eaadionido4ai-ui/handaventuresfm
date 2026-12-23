@@ -156,7 +156,7 @@ const story = {
           kind: 'bad',
           head: 'Stop!',
           result: [
-            { who: 'kuya', mood: 'shock', say: 'Hoy! Let go of that string! Get away from the wires!' },
+            { who: 'kuya', mood: 'shock', say: 'Hey! Let go of that string! Get away from the wires!' },
             'You drop the string, and you both run home.',
           ],
           tip: 'A string touching electric wires can be very dangerous, especially when it’s wet. Let go and tell a grown-up.',
@@ -259,7 +259,7 @@ const story = {
           who: 'radio',
           say: 'Signal No. 3 is now raised. Strong winds and heavy rain are expected tonight. Please stay indoors.',
         },
-        'Rain pounds the yero roof. The coconut tree bends in the wind.',
+        'Rain pounds the metal roof. The coconut tree bends in the wind.',
         { sfx: 'CLICK!' },
         'All the lights go out. Brownout!',
         { who: 'migo', mood: 'shock', say: '{sib}! It’s so dark! I’m scared!' },
@@ -359,7 +359,7 @@ const story = {
           head: 'Too close!',
           result: [
             { who: 'mama', mood: 'shock', say: 'Get away from the window! The glass could break!' },
-            'In the morning, you find out it was a sheet of yero from a neighbor’s roof.',
+            'In the morning, you find out it was a metal sheet from a neighbor’s roof.',
           ],
           tip: 'Wind can throw things hard enough to crack window glass. Never stand near windows during a typhoon.',
           next: 'eye',
@@ -376,7 +376,7 @@ const story = {
         'After many hours, the wind stops. The rain stops too. Everything is very quiet.',
         { who: 'you', think: 'Wow, I can see stars! Is the typhoon over?' },
         { sfx: 'BZZT!' },
-        { who: 'tonton', via: 'text', mood: 'happy', say: 'Bagyo is over!! Let’s go outside and look!' },
+        { who: 'tonton', via: 'text', mood: 'happy', say: 'The typhoon is over!! Let’s go outside and look!' },
       ],
       choices: [
         {

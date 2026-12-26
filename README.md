@@ -2,7 +2,7 @@
 
 **HANDAventures: Handling Adversities through Interactive Story Game Adventure**
 
-This repository is the same Handaventures game as the claude.ai page, version 5 of December 19, 2026, made installable. On a phone it gets its own icon on the home screen, opens without the browser bar, and plays without internet after the first visit.
+This repository holds the installable Handaventures game, version 5.1 of December 23, 2026: five stories, in English. On a phone it gets its own icon on the home screen, opens without the browser bar, and plays without internet after the first visit.
 
 Subject for code and content validation. Concept by Celine Tatco, Senior Project Associate, UPRI. Developed with AI assistance by Edward Andrew A. Dionido, Science Research Specialist II, UPRI. Code validated by: Yoshilyn P. Fujitani.
 
@@ -67,6 +67,8 @@ To try a build, serve the folder, for example with `npx serve`, and open the add
 
 In `film/`, `director.s` is the stage, `director.s.W` the place on stage, `director.A(id)` a character and `director.X` the middle of the place.
 
+Write the stories in plain English for ages 7 to 12. Filipino words stay for what family members call each other (anak, apo, Ate, Kuya, Lola), for people and games with no everyday English name (tanod, tumbang preso) and for the names of the storms. Other words should not switch languages in the middle of a sentence.
+
 ## What is in this repository
 
 - `index.html`: the game, with the install tags in its head. Made by `npm run build`, so change `src/`, not this file.
@@ -78,3 +80,25 @@ In `film/`, `director.s` is the stage, `director.s.W` the place on stage, `direc
 - `icons/`: app icons for Android, iPhone and browser tabs
 - `screenshots/`: pictures for the install screen on Android
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
+
+## What changed
+
+### Version 5.1, December 23, 2026
+
+Seven lines dropped a Filipino word into an English sentence, which sounded forced. They are now in plain English. The scenes, the choices, the safety tips, the stars and the endings are the same.
+
+| Story and scene | Before | Now |
+| --- | --- | --- |
+| Bagyong Kulog, Kite trouble | Hoy! Let go of that string! | Hey! Let go of that string! |
+| Bagyong Kulog, Brownout! | Rain pounds the yero roof. | Rain pounds the metal roof. |
+| Bagyong Kulog, BANG! | it was a sheet of yero from a neighbor’s roof | it was a metal sheet from a neighbor’s roof |
+| Bagyong Kulog, Suddenly, quiet | Bagyo is over!! | The typhoon is over!! |
+| Bagyong Agos, Time to go | Hay, you’re right, apo. | You’re right, apo. |
+| Bagyong Agos, At the evacuation center | Hoy! Get back here! | Hey! Get back here! |
+| Lockdown at School, Meeting your family | My Kuya is outside the gate! | My big brother is outside the gate! |
+
+This version also has the fixes from the code review of December 21, 2026: the game opens even when its saved data is damaged, a cancelled swipe no longer changes the story, the keyboard stays inside an open sheet, and the browser blocks any request the game’s code tries to send.
+
+### Version 5, December 19, 2026
+
+The first installable version.

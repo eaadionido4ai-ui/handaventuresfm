@@ -265,7 +265,7 @@ const story = {
           say: 'The lockdown is over, and everyone is safe. Students, please go to the covered court to meet your families.',
         },
         'Your class walks to the covered court. Many parents are waiting at the gate.',
-        { who: 'tonton', say: 'My Kuya is outside the gate! Let’s just go out to him!' },
+        { who: 'tonton', say: 'My big brother is outside the gate! Let’s just go out to him!' },
       ],
       choices: [
         {
